@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MEVA MIX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/images/logo.png"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/","gsap":"https://cdn.jsdelivr.net/npm/gsap@3.12.5/index.js","gsap/ScrollTrigger":"https://cdn.jsdelivr.net/npm/gsap@3.12.5/ScrollTrigger.js"}}</script>
+</head><body>
+<canvas id="hero-canvas"></canvas>
+<header class="glass"><img class="logo" src="assets/images/logo.png" alt="MEVA MIX">
+<nav><a href="#catalog" data-t="nav_catalog"></a><a href="#contact" data-t="nav_contact"></a></nav>
+<div class="tools"><button id="lang" class="pill">RU</button><button id="cart-btn" class="pill mag">🛒 <span id="cart-count">0</span></button></div></header>
+<section class="hero"><h1 id="hero-title" data-t="hero_title"></h1><p data-t="hero_sub"></p><a href="#catalog" class="btn mag" data-t="hero_btn"></a></section>
+<section id="catalog"><h2 data-t="catalog"></h2><div id="filters"></div><div id="grid"></div></section>
+<footer id="contact" class="glass"><p>📞 +998 90 962 74 74 · +998 91 200 82 33 · Telegram: @MevaMIx_Bot</p></footer>
+<aside id="drawer" class="glass"><div class="dh"><h3 data-t="cart"></h3><button id="close">✕</button></div><div id="items"></div><div class="total"><span data-t="total"></span> <b id="total"></b></div><button id="checkout" class="btn" data-t="checkout"></button></aside>
+<dialog id="dlg"><form id="form"><h3 data-t="checkout"></h3>
+<input name="name" required data-p="name"><input name="phone" required type="tel" data-p="phone">
+<select name="delivery"><option value="delivery" data-t="delivery"></option><option value="pickup" data-t="pickup"></option></select>
+<input name="address" data-p="address">
+<select name="payment"><option value="cash" data-t="cash"></option><option value="transfer" data-t="transfer"></option></select>
+<button class="btn" data-t="send"></button><button type="button" id="cancel" class="pill" data-t="cancel"></button></form></dialog>
+<div id="toast"></div>
+<script type="module" src="app.js"></script></body></html>
